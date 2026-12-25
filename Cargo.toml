@@ -3,7 +3,7 @@ name = "SigmaOauth"
 version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
-description = "SigmaOS component - part of multi-repository architecture"
+description = "OAuth/auth component (declared scaffold; see repository)."
 
 [lib]
 name = "SigmaOauth"

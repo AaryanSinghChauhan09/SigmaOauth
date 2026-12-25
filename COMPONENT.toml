@@ -4,7 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOauth component"
+description = "OAuth/auth component (declared scaffold; see repository)."
 upstream = []
 
 [contract]
