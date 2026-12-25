@@ -21,4 +21,4 @@ cargo fmt --check
 
 ## Repository Skill
 
-- Read `.agents/skills/sigmaos-universal-component-maintenance/SKILL.md` before changing code, tests, or manifests.
+- Read `~/.agents/skills/sigmaos-universal-component-maintenance/SKILL.md` before changing code, tests, or manifests.
